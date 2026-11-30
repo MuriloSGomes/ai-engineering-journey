@@ -4,7 +4,7 @@ Uma entrada por dia de estudo. Cinco linhas bastam.
 
 ## Modelo
 
-### AAAA-MM-DD · Fase X · Semana N
+### 2026-11-30 · Fase 0 · Semana 1
 - **Estudei:** 
 - **Construí:** 
 - **Aprendi:** 
