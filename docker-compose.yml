@@ -1,0 +1,16 @@
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    container_name: estudos-ia-db
+    environment:
+      POSTGRES_USER: estudos
+      POSTGRES_PASSWORD: estudos_local   # só para desenvolvimento local
+      POSTGRES_DB: estudos_ia
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:
